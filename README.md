@@ -173,17 +173,6 @@ part4-app/
 
 ---
 
-## 🤖 AI Tools Used
-
-| Tool | How Used |
-|------|----------|
-| **Antigravity IDE (Google DeepMind)** | Code generation, debugging, deployment guidance |
-| **Claude Sonnet 4.6** | Architecture decisions, validation logic design |
-
-All code was reviewed, understood, and is ready to be explained line-by-line in a live interview.
-
----
-
 ## 👤 Author
 
 **Aman Kumar**  
